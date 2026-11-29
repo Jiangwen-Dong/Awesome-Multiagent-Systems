@@ -4,6 +4,8 @@ A survey-style reading list of 2025–2026 research on how multiple agents coord
 
 This list will continue to be updated with new papers, surveys, and refinements to the framework. See [Contributing](#contributing) to suggest an addition.
 
+*Catalogue updated 29 November 2026.* The NeurIPS 2026 entries link to the official conference program.
+
 ## Framework
 
 1. [Methods and Foundations](#1-methods-and-foundations)
@@ -70,6 +72,7 @@ These papers study how language-model agents form teams, exchange information, a
 | --- | --- | --- | --- | --- |
 | [Multi-Agent Design: Optimizing Agents with Better Prompts and Topologies](https://iclr.cc/virtual/2026/poster/10010348) | Zhou et al. | ICLR 2026 | | MASS searches over agent prompts and communication topologies in three stages. |
 | [MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://proceedings.mlr.press/v306/ke26c.html) | Ke et al. | ICML 2026 | [MAS-Orchestra](https://github.com/SalesforceAIResearch/MAS-Orchestra) | Trains an orchestrator to compose a team of callable subagents and uses MASBENCH to test where teams help. |
+| [FlowMAS: Learning Multi-Agent Workflow Topology via Information-guided Generative Flow Network](https://neurips.cc/virtual/2026/poster/152834) | Wang et al. | NeurIPS 2026 | | Uses generative flow networks to search for agent workflow topologies that balance information contribution and communication cost. |
 | [Multi-Agent Collaboration via Evolving Orchestration](https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1320d2e2842169c6fc89dcbd80e94d0-Abstract-Conference.html) | Dang et al. | NeurIPS 2025 | [ChatDev](https://github.com/OpenBMB/ChatDev/tree/puppeteer) | Learns a central orchestrator that selects which agent acts next as the task state changes. |
 | [AgentNet: Decentralized Evolutionary Coordination for LLM-based Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9a379c1b05793d1c42dc832269834515-Abstract-Conference.html) | Yang et al. | NeurIPS 2025 | [AgentNet](https://github.com/zoe-yyx/agentnet) | Lets agents adapt task routing and communication links through a decentralized graph and retrieval-based memory. |
 | [MasRouter: Learning to Route LLMs for Multi-Agent Systems](https://aclanthology.org/2025.acl-long.757/) | Yue et al. | ACL 2025 | [MasRouter](https://github.com/yanweiyue/masrouter) | Selects a collaboration mode, assigns roles, and routes each role to an LLM for a given query. |
@@ -79,6 +82,7 @@ These papers study how language-model agents form teams, exchange information, a
 | Paper | Authors | Venue | Code / Data | Main contribution |
 | --- | --- | --- | --- | --- |
 | [OrchDebate: Adaptive Orchestration for Multi-Agent Debate via Self-Evolving Skills](https://aclanthology.org/2026.emnlp-main.2078/) | Zhou et al. | EMNLP 2026 | | Adapts who participates, what agents see, and when debate stops based on the current debate state. |
+| [Overcoming Attention Distraction: Training-Free Latent Communication for Multi-Agent Systems](https://neurips.cc/virtual/2026/poster/150982) | Zhou et al. | NeurIPS 2026 | | Projects agents' latent messages onto shared semantic directions to filter irrelevant signals during collaboration. |
 | [Breaking Mental Set to Improve Reasoning through Diverse Multi-Agent Debate](https://proceedings.iclr.cc/paper_files/paper/2025/hash/3de667dab3b3d812583abc0a786139a0-Abstract-Conference.html) | Liu et al. | ICLR 2025 | [DMAD](https://github.com/MraDonkey/DMAD) | Gives agents distinct reasoning strategies and lets them revise their solutions through debate. |
 
 See [Metrics and Failure Analysis](#32-metrics-and-failure-analysis) for comparisons between debate, voting, and process-level evaluation.
@@ -89,6 +93,7 @@ See [Metrics and Failure Analysis](#32-metrics-and-failure-analysis) for compari
 | --- | --- | --- | --- | --- |
 | [Stronger-MAS: Multi-Agent Reinforcement Learning for Collaborative LLMs](https://iclr.cc/virtual/2026/poster/10010282) | Zhao et al. | ICLR 2026 | [PettingLLMs](https://github.com/pettingllms-ai/PettingLLMs) | Groups trajectories by agent and turn to train role-specialized LLMs with on-policy reinforcement learning. |
 | [From Interaction Trajectories to Prompt Rules: Credit Assignment for Multi-Agent Prompt Optimization](https://proceedings.mlr.press/v306/wu26bp.html) | Wu et al. | ICML 2026 | [TRUCE](https://github.com/bingo-w/TRUCE) | Connects outcomes to segments of agent interaction and revises the prompt rules responsible for those behaviors. |
+| [Learning Decentralized LLM Collaboration with Multi-Agent Actor Critic](https://proceedings.mlr.press/v306/liu26k.html) | Liu et al. | ICML 2026 | [CoMLRL](https://github.com/OpenMLRL/CoMLRL/releases/tag/v1.3.2) | Trains LLMs for decentralized execution and compares centralized and decentralized critics across reward settings. |
 | [ACC-Collab: An Actor-Critic Approach to Multi-Agent LLM Collaboration](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e187897ed7780a579a0d76fd4a35d107-Abstract-Conference.html) | Estornell et al. | ICLR 2025 | [ACC-Collab](https://github.com/LlenRotse/ACC-Collab) | Trains an actor and a critic as a team that iteratively proposes and revises solutions. |
 
 ### 1.2 Multi-Agent Reinforcement Learning
@@ -101,6 +106,8 @@ The focus here is learning and deploying policies in an environment with interac
 | --- | --- | --- | --- | --- |
 | [Automata-Conditioned Cooperative Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v306/yalcinkaya26a.html) | Yalcinkaya et al. | ICML 2026 | [ACC-MARL](https://github.com/rad-dfa/acc-marl) | Uses automata to represent temporal objectives and learns decentralized policies that support task assignment at test time. |
 | [Multi-Agent Guided Policy Optimization](https://iclr.cc/virtual/2026/poster/10009778) | Li et al. | ICLR 2026 | [MAGPO](https://github.com/liyheng/MAGPO) | Uses a centralized joint policy to guide exploration and aligns the resulting decentralized policies for execution. |
+| [SamaDICE: Safe Multi-Agent Reinforcement Learning with Stationary Distribution Correction Estimation](https://neurips.cc/virtual/2026/poster/150278) | Bui et al. | NeurIPS 2026 | | Corrects for distribution shift when estimating safety costs in offline multi-agent reinforcement learning. |
+| [Semantic-level Exploration for Multi-Agent Reinforcement Learning](https://neurips.cc/virtual/2026/poster/152298) | Yin et al. | NeurIPS 2026 | | Quantizes observation–action pairs into prototypes so agents can reuse exploration counts across similar situations. |
 | [Oryx: a Scalable Sequence Model for Many-Agent Coordination in Offline MARL](https://proceedings.neurips.cc/paper_files/paper/2025/hash/efc12560842b25037c6d2d77754239f5-Abstract-Conference.html) | Formanek et al. | NeurIPS 2025 | [Oryx](https://github.com/instadeepai/og-marl#oryx-a-scalable-sequence-model-for-offline-marl) | Combines a sequence model with implicit constraint Q-learning to learn long-horizon coordination from offline trajectories. |
 | [Multi-Agent Credit Assignment with Pretrained Language Models](https://proceedings.mlr.press/v258/li25e.html) | Li et al. | AISTATS 2025 | [SAMA](https://github.com/ewanlee/SAMA) | Uses a pretrained model to decompose sparse-reward tasks into subgoals for agent policies. |
 
@@ -109,6 +116,8 @@ The focus here is learning and deploying policies in an environment with interac
 | Paper | Authors | Venue | Code / Data | Main contribution |
 | --- | --- | --- | --- | --- |
 | [GRDC: A Unified Graph-Driven Framework for Role Discovery and Communication in Multi-Agent Reinforcement Learning](https://ojs.aaai.org/index.php/AAAI/article/view/40185) | Gao et al. | AAAI 2026 | | Builds interaction graphs from local trajectories to discover roles and guide communication under partial observability. |
+| [LLM-Guided Communication for Cooperative Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v306/bae26c.html) | Bae et al. | ICML 2026 | [LMAC](https://github.com/SaaangJun/LMAC) | Uses an LLM to refine communication rules that help agents reconstruct the state from partial observations. |
+| [Events as Triggers for Behavioral Diversity in Multi-Agent Reinforcement Learning](https://neurips.cc/virtual/2026/poster/153421) | Büchi et al. | NeurIPS 2026 | [Events-MARL](https://github.com/proroklab/Events-MARL) | Adapts a shared policy in response to events so agents can take on different behaviors as the task changes. |
 | [Cross-environment Cooperation Enables Zero-shot Multi-agent Coordination](https://proceedings.mlr.press/v267/jha25b.html) | Jha et al. | ICML 2025 (Oral) | [CEC](https://github.com/KJha02/crossEnvCooperation) | Trains policies across procedurally generated tasks to coordinate with unfamiliar human or AI partners. |
 | [Self-Play Q-Learners Can Provably Collude in the Iterated Prisoner’s Dilemma](https://proceedings.mlr.press/v267/bertrand25a.html) | Bertrand et al. | ICML 2025 | [Code](https://github.com/QB3/cooperation-prisoners-dilemma) | Proves conditions under which self-play Q-learners converge to win-stay, lose-shift in a mixed-motive game. |
 
@@ -129,8 +138,10 @@ These papers study how strategic behavior, incentives, and equilibrium constrain
 | Paper | Authors | Venue | Code / Data | Main contribution |
 | --- | --- | --- | --- | --- |
 | [Scaling Inference-Time Computation via Opponent Simulation: Enabling Online Strategic Adaptation in Repeated Negotiation](https://proceedings.mlr.press/v306/liu26ef.html) | Liu et al. | ICML 2026 | | Adapts to unknown opponents in repeated negotiation by simulating their behavior during inference. |
+| [Market-Based Runtime Resource Allocation for LLM Multi-Agent Systems](https://neurips.cc/virtual/2026/poster/155373) | Huang et al. | NeurIPS 2026 | | Uses budget-constrained bids to allocate scarce runtime resources among agents with competing requests. |
 | [Everyone Contributes! Incentivizing Strategic Cooperation in Multi-LLM Systems via Sequential Public Goods Games](https://www.ifaamas.org/Proceedings/aamas2026/pdfs/SJPO2377.pdf) | Liang et al. | AAMAS 2026 | [MAC-SPGG](https://github.com/YunhaoLiang/MAC-SPGG) | Designs incentives that make costly contributions an equilibrium outcome in sequential multi-agent generation. |
 | [Fair Coordination in Strategic Scheduling](https://www.ifaamas.org/Proceedings/aamas2026/pdfs/BOCM2167.pdf) | Lee et al. | AAMAS 2026 | | Characterizes the computational complexity of scheduling rules that combine equilibrium and fairness requirements. |
+| [The Multi-Agent Off-Switch Game](https://ifaamas.csc.liv.ac.uk/Proceedings/aamas2026/pdfs/HQQZ1937.pdf) | Agrawal et al. | AAMAS 2026 | | Gives formal conditions under which strategic interactions undermine a team's willingness to defer to human intervention. |
 
 ## 2. Application Domains
 
@@ -146,6 +157,7 @@ Agents work on shared artifacts such as code, tests, execution traces, and repro
 | [Agent-Based Ensemble Reasoning for Repository-Level Issue Resolution](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/233/Agent-Based-Ensemble-Reasoning-for-Repository-Level-Issue-Resolution) | Tian et al. | ICSE 2026 | | Divides repository-level repair among agents that generate, prune, and select candidate patches. |
 | [Automated Software Test Generation at Industry Scale Using a Multi-Agent Architecture and Workflow Integration](https://conf.researchr.org/details/icse-2026/icse-2026-software-engineering-in-practice/58/Automated-Software-Test-Generation-at-Industry-Scale-Using-a-Multi-Agent-Architecture) | Rastenis et al. | ICSE 2026 (SEIP, Distinguished Paper) | | Coordinates test generation, execution, and repair in an industrial development workflow. |
 | [AgentExecutor: Partial Code Execution via Agentic Context Generation](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/25/AgentExecutor-Partial-Code-Execution-via-Agentic-Context-Generation) | Chen et al. | ASE 2026 | [AgentExecutor](https://github.com/iCSawyer/AgentExecutor) | Uses agents to construct and refine the execution context needed to run isolated code fragments. |
+| [AgentRoom: Concurrent Multi-Agent Coding in a CRDT-Backed Shared Workspace](https://neurips.cc/virtual/2026/poster/148882) | Cho and Lee | NeurIPS 2026 | | Lets coding agents claim files and share progress while editing concurrently in a workspace backed by conflict-free replicated data types. |
 | [Lessons Learned: A Multi-Agent Framework for Code LLMs to Learn and Improve](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9d5d8162d91727959aa1a47e5d15dd50-Abstract-Conference.html) | Liu et al. | NeurIPS 2025 | [LessonL](https://github.com/MITIBM-FastCoder/LessonL) | Shares lessons from successful and failed attempts so code agents can reuse one another's optimization strategies. |
 
 ### 2.2 Scientific Discovery
@@ -157,6 +169,7 @@ Agents divide work across hypothesis generation, critique, experimentation, or i
 | [Accelerating scientific discovery with Co-Scientist](https://www.nature.com/articles/s41586-026-10644-y) | Gottweis et al. | Nature 2026 | | Specialist agents generate, critique, and refine scientific hypotheses through repeated rounds of review and ranking. |
 | [AgenticSciML: collaborative multi-agent systems for emergent discovery in scientific machine learning](https://www.nature.com/articles/s44387-026-00102-5) | Jiang and Karniadakis | npj Artificial Intelligence 2026 | [AgenticSciML](https://github.com/Qile-J/AgenticSciML) | Uses agents with different specialties to propose and test methods for physics-informed learning and operator learning. |
 | [ChemGraph as an agentic framework for computational chemistry workflows](https://www.nature.com/articles/s42004-025-01776-9) | Pham et al. | Communications Chemistry 2026 | [ChemGraph](https://github.com/argonne-lcf/ChemGraph) | Assigns specialized agents to subtasks in atomistic simulation workflows and evaluates their handling of multistep requests. |
+| [SCHOLARPEER: A Multi-Agent Framework for Automated Peer Review](https://neurips.cc/virtual/2026/poster/152167) | Goyal et al. | NeurIPS 2026 | | Coordinates literature search, baseline checking, and technical critique to support review of machine learning submissions. |
 | [Agent Laboratory: Using LLM Agents as Research Assistants](https://aclanthology.org/2025.findings-emnlp.320/) | Schmidgall et al. | EMNLP 2025 (Findings) | [Agent Laboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) | Uses research roles to hand off literature review, experimentation, and manuscript preparation with optional human feedback. |
 
 ### 2.3 Information Retrieval and Evidence Synthesis
@@ -191,6 +204,8 @@ Agents coordinate decisions across intersections, vehicles, or energy assets. Th
 | --- | --- | --- | --- | --- |
 | [CoLLMLight: Cooperative Large Language Model Agents for Network-Wide Traffic Signal Control](https://iclr.cc/virtual/2026/poster/10010107) | Yuan et al. | ICLR 2026 | [CoLLMLight](https://github.com/zirui-yuan/CoLLMLight) | Coordinates traffic signal decisions by caching and sharing asynchronous reasoning about neighboring intersections. |
 | [CONSENT: A Negotiation Framework for Leveraging User Flexibility in Vehicle-to-Building Charging under Uncertainty](https://www.ifaamas.org/Proceedings/aamas2026/pdfs/ODFH4798.pdf) | Sen et al. | AAMAS 2026 | | Negotiates charging schedules with drivers based on their flexibility in departure times and required charge. |
+| [KAN-Enhanced Graph Learning for Active Voltage Control in Dynamic Power Systems](https://www.ifaamas.org/Proceedings/aamas2026/pdfs/WDUC5953.pdf) | Sun et al. | AAMAS 2026 | | Uses topology-aware multi-agent reinforcement learning to regulate voltages as distribution grids are reconfigured. |
+| [MAPLE: Latent Multi-Agent Play for End-to-End Autonomous Driving](https://neurips.cc/virtual/2026/poster/156060) | Yasarla et al. | NeurIPS 2026 | | Trains a driving policy with latent rollouts in which the ego vehicle and nearby traffic agents react to one another. |
 | [Role-aware Multi-agent Reinforcement Learning for Coordinated Emergency Traffic Control](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cb22704ebc9bc4e0ef875d1959651012-Abstract-Conference.html) | Cheng et al. | NeurIPS 2025 | [RMTC](https://github.com/mingchenghexi/RMTC) | Assigns roles to traffic lights and vehicles to coordinate navigation and signaling around emergency traffic. |
 
 ### 2.6 Robotics and Cooperative Perception
@@ -212,6 +227,7 @@ See [Benchmarks and Datasets](#31-benchmarks-and-datasets) for evaluation resour
 | Paper | Authors | Venue | Code / Data | Main contribution |
 | --- | --- | --- | --- | --- |
 | [Unsupervised Multi-agent and Single-agent Perception from Cooperative Views](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unsupervised_Multi-agent_and_Single-agent_Perception_from_Cooperative_Views_CVPR_2026_paper.html) | Yang et al. | CVPR 2026 | | Uses shared LiDAR views as supervision for 3D object detection with individual and cooperating agents. |
+| [Long-SCOPE: Fully Sparse Long-Range Cooperative 3D Perception](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Long-SCOPE_Fully_Sparse_Long-Range_Cooperative_3D_Perception_CVPR_2026_paper.html) | Wang et al. | CVPR 2026 | | Matches sparse detection queries across vehicles to improve long-range perception under localization error. |
 | [TraF-Align: Trajectory-aware Feature Alignment for Asynchronous Multi-agent Perception](https://openaccess.thecvf.com/content/CVPR2025/papers/Song_TraF-Align_Trajectory-aware_Feature_Alignment_for_Asynchronous_Multi-agent_Perception_CVPR_2025_paper.pdf) | Song et al. | CVPR 2025 | [TraF-Align](https://github.com/zhyingS/TraF-Align) | Predicts object feature trajectories to align delayed observations across vehicles. |
 
 ## 3. Evaluation and Reliability
@@ -220,9 +236,11 @@ See [Benchmarks and Datasets](#31-benchmarks-and-datasets) for evaluation resour
 
 | Paper | Authors | Venue | Code / Data | Main contribution |
 | --- | --- | --- | --- | --- |
-| [MARL2Grid-TR: A Multi-Agent RL Benchmark in Power Grid Operations](https://iclr.cc/virtual/2026/poster/10007538) | Marchesini et al. | ICLR 2026 | | Provides a power-grid environment for evaluating cooperation among transmission system operators. |
+| [MARL2Grid-TR: A Multi-Agent RL Benchmark in Power Grid Operations](https://iclr.cc/virtual/2026/poster/10007538) | Marchesini et al. | ICLR 2026 | | Provides a simulator for decentralized control across substations and generators, developed with transmission system operators. |
 | [PAC-Bench: Evaluating Multi-Agent Collaboration under Privacy Constraints](https://aclanthology.org/2026.findings-acl.1552/) | Park et al. | ACL 2026 (Findings) | [PAC-Bench](https://github.com/PAC-Bench/PAC-Bench) | Evaluates how agents balance collaboration with limits on sharing private information. |
 | [V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.pdf) | Li et al. | CVPR 2026 | [V2U4Real](https://github.com/VjiaLi/V2U4Real) | Pairs vehicle and drone sensor data for benchmarks in cooperative 3D detection and tracking. |
+| [ProtocolBench: Which LLM MultiAgent Protocol to Choose?](https://proceedings.mlr.press/v306/du26l.html) | Du et al. | ICML 2026 | [AgentProtocols](https://github.com/ulab-uiuc/AgentProtocols) | Compares agent protocols on task success, latency, messaging overhead, and resilience to failures. |
+| [AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators](https://neurips.cc/virtual/2026/poster/139450) | Mazumder et al. | NeurIPS 2026 | [Dataset](https://huggingface.co/datasets/AgentCollabBench/AgentCollabBench) | Uses process-level tests to detect dropped constraints, propagated errors, and context leakage across agent handoffs. |
 | [MultiAgentBench: Evaluating the Collaboration and Competition of LLM Agents](https://aclanthology.org/2025.acl-long.421/) | Zhu et al. | ACL 2025 | [MARBLE](https://github.com/ulab-uiuc/MARBLE) | Tests LLM teams in collaborative and competitive scenarios using task scores and coordination milestones. |
 | [RCP-Bench: Benchmarking Robustness for Collaborative Perception Under Diverse Corruptions](https://openaccess.thecvf.com/content/CVPR2025/papers/Du_RCP-Bench_Benchmarking_Robustness_for_Collaborative_Perception_Under_Diverse_Corruptions_CVPR_2025_paper.pdf) | Du et al. | CVPR 2025 | [RCP-Bench](https://github.com/LuckyDush/RCP-Bench) | Benchmarks collaborative detection under sensor failures, environmental corruptions, and temporal misalignment. |
 
@@ -231,6 +249,9 @@ See [Benchmarks and Datasets](#31-benchmarks-and-datasets) for evaluation resour
 | Paper | Authors | Venue | Code / Data | Main contribution |
 | --- | --- | --- | --- | --- |
 | [A Diagnostic Study of Multi-Agent LLMs for Real-World Debates](https://proceedings.mlr.press/v306/pitre26a.html) | Pitre et al. | ICML 2026 | [Diagnostics](https://github.com/priyapitre/DiagnosticStudyofLLMs) | Measures engagement, responsiveness, and influence during debate alongside final outcomes. |
+| [Multi-Agent Teams Hold Experts Back](https://proceedings.mlr.press/v306/pappu26a.html) | Pappu et al. | ICML 2026 | [Code](https://github.com/apappu97/multi-agent-teams-hold-experts-back) | Finds that self-organizing LLM teams can underperform their strongest member when consensus dilutes expert judgments. |
+| [AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems](https://neurips.cc/virtual/2026/poster/151949) | Zhang et al. | NeurIPS 2026 | [AgentForesight](https://github.com/ZBox1005/AgentForesight) | Trains an auditor to identify decisive errors from partial execution traces while a team is still working. |
+| [The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size](https://neurips.cc/virtual/2026/poster/154852) | Bertalanic and Fortuna | NeurIPS 2026 | | Proposes and tests a scaling law for the effective team size of LLM agents whose answers are correlated. |
 | [Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/934252acd87f254d5d4672fbde283bd2-Abstract-Conference.html) | Choi et al. | NeurIPS 2025 | [Debate or Vote](https://github.com/deeplearning-wisc/debate-or-vote) | Finds that majority voting accounts for most measured gains attributed to debate across seven NLP benchmarks. |
 | [Why Do Multi-Agent LLM Systems Fail?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html) | Cemri et al. | NeurIPS 2025 (Datasets and Benchmarks) | [MAST](https://github.com/multi-agent-systems-failure-taxonomy/MAST) | Identifies 14 failure modes in LLM teams and releases annotated execution traces. |
 | [On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents](https://proceedings.mlr.press/v267/huang25ay.html) | Huang et al. | ICML 2025 | [MAS-Resilience](https://github.com/CUHK-ARISE/MAS-Resilience) | Compares how team structures tolerate faulty agents and tests review mechanisms that correct their outputs. |
@@ -238,6 +259,10 @@ See [Benchmarks and Datasets](#31-benchmarks-and-datasets) for evaluation resour
 
 ## Contributing
 
-To suggest a paper, please include the official publication link, venue and year, a short description of how the agents interact, the proposed section, and any author-released code or data. [Open an issue](https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems/issues) or [submit a pull request](https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems/pulls).
+To suggest a paper, please include the official publication link, venue and year, a short description of how the agents interact, the proposed section, and any author-released code or data. [Suggest a paper](https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems/issues/new?template=suggest-paper.yml) or [submit a pull request](https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems/pulls).
 
 README layout inspired by [Awesome-Knowledge-Fusion](https://github.com/duguodong7/Awesome-Knowledge-Fusion).
+
+## License
+
+The original catalogue text and organization are licensed under [Creative Commons Attribution 4.0 International](LICENSE). See the linked sources for the terms covering individual papers, code, and datasets.

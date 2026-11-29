@@ -1,0 +1,38 @@
+name: Suggest a paper
+description: Propose a paper for the multi-agent systems catalogue.
+title: "Paper suggestion: "
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Official paper link
+      description: Link to the proceedings, publisher, or official conference record.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue, year, and track
+      placeholder: ACL 2026 (Findings)
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Suggested README section
+      placeholder: 2.1 Software Engineering
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Coordination contribution
+      description: Briefly explain how the agents interact and what evidence supports the main contribution.
+    validations:
+      required: true
+  - type: input
+    id: artifacts
+    attributes:
+      label: Author-released code or data
+      placeholder: https://...
