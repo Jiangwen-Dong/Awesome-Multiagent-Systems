@@ -4,7 +4,7 @@ A survey-style reading list of 2025–2026 research on how multiple agents coord
 
 This list will continue to be updated with new papers, surveys, and refinements to the framework. See [Contributing](#contributing) to suggest an addition.
 
-*Catalogue updated 29 November 2026.* The NeurIPS 2026 entries link to the official conference program.
+*Catalogue updated 3 December 2026.* The NeurIPS 2026 entries link to the official conference program.
 
 ## Framework
 
@@ -73,6 +73,8 @@ These papers study how language-model agents form teams, exchange information, a
 | [Multi-Agent Design: Optimizing Agents with Better Prompts and Topologies](https://iclr.cc/virtual/2026/poster/10010348) | Zhou et al. | ICLR 2026 | | MASS searches over agent prompts and communication topologies in three stages. |
 | [MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://proceedings.mlr.press/v306/ke26c.html) | Ke et al. | ICML 2026 | [MAS-Orchestra](https://github.com/SalesforceAIResearch/MAS-Orchestra) | Trains an orchestrator to compose a team of callable subagents and uses MASBENCH to test where teams help. |
 | [FlowMAS: Learning Multi-Agent Workflow Topology via Information-guided Generative Flow Network](https://neurips.cc/virtual/2026/poster/152834) | Wang et al. | NeurIPS 2026 | | Uses generative flow networks to search for agent workflow topologies that balance information contribution and communication cost. |
+| [S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning](https://ojs.aaai.org/index.php/AAAI/article/view/40180) | Dong et al. | AAAI 2026 | [S-DAG](https://github.com/WanyuGroup/AAAI2026_S-DAG) | Builds a dependency graph over the subjects in a query and assigns each subject to an LLM with matching expertise. |
+| [HybridFlow: Resource-Adaptive Subtask Routing for Efficient Edge-Cloud LLM Inference](https://proceedings.mlr.press/v306/dong26g.html) | Dong et al. | ICML 2026 | [HybridFlow](https://github.com/WanyuGroup/ICML2026_HybridFlow) | Runs ready subtasks in parallel and routes them between edge and cloud models based on expected accuracy, latency, and API cost. |
 | [Multi-Agent Collaboration via Evolving Orchestration](https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1320d2e2842169c6fc89dcbd80e94d0-Abstract-Conference.html) | Dang et al. | NeurIPS 2025 | [ChatDev](https://github.com/OpenBMB/ChatDev/tree/puppeteer) | Learns a central orchestrator that selects which agent acts next as the task state changes. |
 | [AgentNet: Decentralized Evolutionary Coordination for LLM-based Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9a379c1b05793d1c42dc832269834515-Abstract-Conference.html) | Yang et al. | NeurIPS 2025 | [AgentNet](https://github.com/zoe-yyx/agentnet) | Lets agents adapt task routing and communication links through a decentralized graph and retrieval-based memory. |
 | [MasRouter: Learning to Route LLMs for Multi-Agent Systems](https://aclanthology.org/2025.acl-long.757/) | Yue et al. | ACL 2025 | [MasRouter](https://github.com/yanweiyue/masrouter) | Selects a collaboration mode, assigns roles, and routes each role to an LLM for a given query. |
@@ -94,6 +96,7 @@ See [Metrics and Failure Analysis](#32-metrics-and-failure-analysis) for compari
 | [Stronger-MAS: Multi-Agent Reinforcement Learning for Collaborative LLMs](https://iclr.cc/virtual/2026/poster/10010282) | Zhao et al. | ICLR 2026 | [PettingLLMs](https://github.com/pettingllms-ai/PettingLLMs) | Groups trajectories by agent and turn to train role-specialized LLMs with on-policy reinforcement learning. |
 | [From Interaction Trajectories to Prompt Rules: Credit Assignment for Multi-Agent Prompt Optimization](https://proceedings.mlr.press/v306/wu26bp.html) | Wu et al. | ICML 2026 | [TRUCE](https://github.com/bingo-w/TRUCE) | Connects outcomes to segments of agent interaction and revises the prompt rules responsible for those behaviors. |
 | [Learning Decentralized LLM Collaboration with Multi-Agent Actor Critic](https://proceedings.mlr.press/v306/liu26k.html) | Liu et al. | ICML 2026 | [CoMLRL](https://github.com/OpenMLRL/CoMLRL/releases/tag/v1.3.2) | Trains LLMs for decentralized execution and compares centralized and decentralized critics across reward settings. |
+| [NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://openreview.net/forum?id=psCz7NClif) | Lu et al. | STAI-X 2026 (Paper Honorable Mention) | [NeuroMAS](https://github.com/haoranlustat/NeuroMAS) | Jointly trains separate LoRA adapters for text-connected LLM agents using a shared reward on the final answer. |
 | [ACC-Collab: An Actor-Critic Approach to Multi-Agent LLM Collaboration](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e187897ed7780a579a0d76fd4a35d107-Abstract-Conference.html) | Estornell et al. | ICLR 2025 | [ACC-Collab](https://github.com/LlenRotse/ACC-Collab) | Trains an actor and a critic as a team that iteratively proposes and revises solutions. |
 
 ### 1.2 Multi-Agent Reinforcement Learning
