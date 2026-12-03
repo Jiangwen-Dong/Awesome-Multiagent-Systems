@@ -6,7 +6,7 @@ body:
     id: paper
     attributes:
       label: Official paper link
-      description: Link to the proceedings, publisher, or official conference record.
+      description: Include the paper title in the issue title. Link to the proceedings, publisher, or official conference record.
       placeholder: https://...
     validations:
       required: true
@@ -14,6 +14,7 @@ body:
     id: venue
     attributes:
       label: Venue, year, and track
+      description: Use the conference or journal publication year. Include the track when applicable.
       placeholder: ACL 2026 (Findings)
     validations:
       required: true
@@ -21,6 +22,7 @@ body:
     id: section
     attributes:
       label: Suggested README section
+      description: Choose the most specific section that fits the paper's main contribution.
       placeholder: 2.1 Software Engineering
     validations:
       required: true
@@ -31,8 +33,11 @@ body:
       description: Briefly explain how the agents interact and what evidence supports the main contribution.
     validations:
       required: true
-  - type: input
+  - type: textarea
     id: artifacts
     attributes:
       label: Author-released code or data
-      placeholder: https://...
+      description: Include separate links when both are available.
+      placeholder: |
+        https://github.com/...
+        https://huggingface.co/datasets/...

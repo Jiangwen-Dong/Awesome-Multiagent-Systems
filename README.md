@@ -33,13 +33,15 @@ This list will continue to be updated with new papers, surveys, and refinements 
 
 ### Scope and classification
 
-A multi-agent study involves at least two decision-making agents whose actions, messages, or outputs affect one another's information, decisions, or outcomes. Agents may share model weights and differ in state, role, or observations. The catalogue records each study once, using the main claim of the paper to decide its placement.
+The catalogue covers studies in which two or more agents exchange information, divide interdependent work, or make coupled decisions under shared constraints. Agents can be language-model instances, learned controllers, robots, or sensing nodes. They may share model weights and differ in state, role, or observations. Each paper appears once under its main contribution.
 
 | Branch | Classification criterion | Example |
 | --- | --- | --- |
 | Methods and foundations | A coordination, learning, or planning mechanism whose formulation applies across tasks or domains. | MasRouter designs a general mechanism for assigning roles and routing models. |
 | Application domains | A system designed around a domain task, with evidence tied to that task's outputs or constraints. | ChemGraph coordinates specialized agents around atomistic simulation workflows. |
 | Evaluation and reliability | A shared environment, dataset, metric, or empirical finding about how interacting agents perform or fail. | V2U4Real provides data and evaluation tasks for cooperative perception. |
+
+Paper titles link to publication records or accessible author copies. When the title links to an author copy, the venue entry links to the official record. The venue column uses the conference or journal publication year.
 
 Four attributes describe how a system coordinates and what evidence supports it.
 
@@ -96,7 +98,7 @@ See [Metrics and Failure Analysis](#32-metrics-and-failure-analysis) for compari
 | [Stronger-MAS: Multi-Agent Reinforcement Learning for Collaborative LLMs](https://iclr.cc/virtual/2026/poster/10010282) | Zhao et al. | ICLR 2026 | [PettingLLMs](https://github.com/pettingllms-ai/PettingLLMs) | Groups trajectories by agent and turn to train role-specialized LLMs with on-policy reinforcement learning. |
 | [From Interaction Trajectories to Prompt Rules: Credit Assignment for Multi-Agent Prompt Optimization](https://proceedings.mlr.press/v306/wu26bp.html) | Wu et al. | ICML 2026 | [TRUCE](https://github.com/bingo-w/TRUCE) | Connects outcomes to segments of agent interaction and revises the prompt rules responsible for those behaviors. |
 | [Learning Decentralized LLM Collaboration with Multi-Agent Actor Critic](https://proceedings.mlr.press/v306/liu26k.html) | Liu et al. | ICML 2026 | [CoMLRL](https://github.com/OpenMLRL/CoMLRL/releases/tag/v1.3.2) | Trains LLMs for decentralized execution and compares centralized and decentralized critics across reward settings. |
-| [NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://openreview.net/forum?id=psCz7NClif) | Lu et al. | STAI-X 2026 (Paper Honorable Mention) | [NeuroMAS](https://github.com/haoranlustat/NeuroMAS) | Jointly trains separate LoRA adapters for text-connected LLM agents using a shared reward on the final answer. |
+| [NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757) | Lu et al. | [STAI-X 2026](https://statsupai.org/STAIX2026/proceedings) ([Paper Honorable Mention](https://statsupai.org/STAIX2026/awards.html)) | [NeuroMAS](https://github.com/haoranlustat/NeuroMAS) | Jointly trains separate LoRA adapters for text-connected LLM agents using a shared reward on the final answer. |
 | [ACC-Collab: An Actor-Critic Approach to Multi-Agent LLM Collaboration](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e187897ed7780a579a0d76fd4a35d107-Abstract-Conference.html) | Estornell et al. | ICLR 2025 | [ACC-Collab](https://github.com/LlenRotse/ACC-Collab) | Trains an actor and a critic as a team that iteratively proposes and revises solutions. |
 
 ### 1.2 Multi-Agent Reinforcement Learning
@@ -243,7 +245,7 @@ See [Benchmarks and Datasets](#31-benchmarks-and-datasets) for evaluation resour
 | [PAC-Bench: Evaluating Multi-Agent Collaboration under Privacy Constraints](https://aclanthology.org/2026.findings-acl.1552/) | Park et al. | ACL 2026 (Findings) | [PAC-Bench](https://github.com/PAC-Bench/PAC-Bench) | Evaluates how agents balance collaboration with limits on sharing private information. |
 | [V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.pdf) | Li et al. | CVPR 2026 | [V2U4Real](https://github.com/VjiaLi/V2U4Real) | Pairs vehicle and drone sensor data for benchmarks in cooperative 3D detection and tracking. |
 | [ProtocolBench: Which LLM MultiAgent Protocol to Choose?](https://proceedings.mlr.press/v306/du26l.html) | Du et al. | ICML 2026 | [AgentProtocols](https://github.com/ulab-uiuc/AgentProtocols) | Compares agent protocols on task success, latency, messaging overhead, and resilience to failures. |
-| [AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators](https://neurips.cc/virtual/2026/poster/139450) | Mazumder et al. | NeurIPS 2026 | [Dataset](https://huggingface.co/datasets/AgentCollabBench/AgentCollabBench) | Uses process-level tests to detect dropped constraints, propagated errors, and context leakage across agent handoffs. |
+| [AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators](https://neurips.cc/virtual/2026/poster/139450) | Mazumder et al. | NeurIPS 2026 | [Code](https://github.com/aritra741/AgentCollabBench) · [Data](https://huggingface.co/datasets/AgentCollabBench/AgentCollabBench) | Uses process-level tests to detect dropped constraints, propagated errors, and context leakage across agent handoffs. |
 | [MultiAgentBench: Evaluating the Collaboration and Competition of LLM Agents](https://aclanthology.org/2025.acl-long.421/) | Zhu et al. | ACL 2025 | [MARBLE](https://github.com/ulab-uiuc/MARBLE) | Tests LLM teams in collaborative and competitive scenarios using task scores and coordination milestones. |
 | [RCP-Bench: Benchmarking Robustness for Collaborative Perception Under Diverse Corruptions](https://openaccess.thecvf.com/content/CVPR2025/papers/Du_RCP-Bench_Benchmarking_Robustness_for_Collaborative_Perception_Under_Diverse_Corruptions_CVPR_2025_paper.pdf) | Du et al. | CVPR 2025 | [RCP-Bench](https://github.com/LuckyDush/RCP-Bench) | Benchmarks collaborative detection under sensor failures, environmental corruptions, and temporal misalignment. |
 
@@ -262,7 +264,7 @@ See [Benchmarks and Datasets](#31-benchmarks-and-datasets) for evaluation resour
 
 ## Contributing
 
-To suggest a paper, please include the official publication link, venue and year, a short description of how the agents interact, the proposed section, and any author-released code or data. [Suggest a paper](https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems/issues/new?template=suggest-paper.yml) or [submit a pull request](https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems/pulls).
+Use the paper title in your issue or pull request title. Include the official paper link, venue and year, track if applicable, and the most specific README section that fits the main contribution. Briefly explain how the agents interact and what evidence supports the contribution. Add links to author-released code or data when available. [Suggest a paper](https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems/issues/new?template=suggest-paper.yml) or [submit a pull request](https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems/pulls).
 
 README layout inspired by [Awesome-Knowledge-Fusion](https://github.com/duguodong7/Awesome-Knowledge-Fusion).
 
