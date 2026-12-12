@@ -22,7 +22,7 @@ body:
     id: section
     attributes:
       label: Suggested README section
-      description: Choose the most specific section that fits the paper's main contribution.
+      description: Choose the most specific section in the [README framework](https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems#framework) that fits the paper's main contribution.
       placeholder: 2.1 Software Engineering
     validations:
       required: true
