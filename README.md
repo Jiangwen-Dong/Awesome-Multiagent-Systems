@@ -4,7 +4,7 @@ A survey-style reading list of 2025–2027 research on how multiple agents coord
 
 We regularly update the list with new papers and surveys.
 
-*Catalogue updated 24 December 2026.* The **2027 (online 2026)** label identifies articles already published online and assigned to a 2027 journal issue.
+*Catalogue updated 24 December 2026.* The **2027 (online 2026)** label identifies articles already published online and assigned to a 2027 journal issue. For conference papers awaiting publication, **accepted** links to the acceptance announcement.
 
 ## Framework
 
@@ -286,6 +286,7 @@ Agents divide work across hypothesis generation, critique, experimentation, or i
 
 | Paper | Authors | Venue | Code / Data | Main contribution |
 | --- | --- | --- | --- | --- |
+| [Evolving Idea Graphs with Learnable Edits-and-Commits for Multi-Agent Scientific Ideation](https://arxiv.org/abs/2605.04922) | Dong et al. | [ICLR 2027](https://openreview.net/forum?id=46DrrdpCC5) ([accepted](https://jiangwen-dong.github.io/#news)) | [EIG](https://github.com/Jiangwen-Dong/idea-graph) | Agents refine a shared graph of scientific claims. A learned controller selects which edits to make and when to turn the graph into a final proposal. |
 | [Accelerating scientific discovery with Co-Scientist](https://www.nature.com/articles/s41586-026-10644-y) | Gottweis et al. | Nature 2026 | | Specialist agents generate, critique, and refine scientific hypotheses through repeated rounds of review and ranking. |
 | [AgenticSciML: collaborative multi-agent systems for emergent discovery in scientific machine learning](https://www.nature.com/articles/s44387-026-00102-5) | Jiang and Karniadakis | npj Artificial Intelligence 2026 | [AgenticSciML](https://github.com/Qile-J/AgenticSciML) | Uses agents with different specialties to propose and test methods for physics-informed learning and operator learning. |
 | [ChemGraph as an agentic framework for computational chemistry workflows](https://www.nature.com/articles/s42004-025-01776-9) | Pham et al. | Communications Chemistry 2026 | [ChemGraph](https://github.com/argonne-lcf/ChemGraph) | Assigns specialized agents to subtasks in atomistic simulation workflows and evaluates their handling of multistep requests. |
