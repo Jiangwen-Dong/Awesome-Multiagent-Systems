@@ -2,11 +2,11 @@ name: Suggest a paper
 description: Propose a paper for the multi-agent systems catalogue.
 title: "Paper suggestion: "
 body:
-  - type: input
+  - type: textarea
     id: paper
     attributes:
-      label: Official paper link
-      description: Include the paper title in the issue title. Link to the proceedings, publisher, or official conference record.
+      label: Paper link and publication status
+      description: Include the paper title in the issue title. Link to the proceedings, publisher, or official conference record. For an accepted paper awaiting proceedings, include the manuscript and a public announcement naming the paper and venue.
       placeholder: https://...
     validations:
       required: true
