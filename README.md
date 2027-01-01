@@ -461,6 +461,7 @@ Agents represent participants in a social, economic, or game setting. The outcom
 | [ResearchTown: Simulator of Human Research Community](https://proceedings.mlr.press/v267/yu25i.html) | Yu et al. | ICML 2025 | [ResearchTown](https://github.com/ulab-uiuc/research-town) | Simulates reading, writing, and peer review as messages between researcher agents and papers in a shared graph. |
 | [TwinMarket: A Scalable Behavioral and Social Simulation for Financial Markets](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5bf234ecf83cd77bc5b77a24ba9338b0-Abstract-Conference.html) | Yang et al. | NeurIPS 2025 | [TwinMarket](https://github.com/FreedomIntelligence/TwinMarket) | Simulates how interactions among investors with different beliefs produce collective market behavior. |
 | [MOSAIC: Modeling Social AI for Content Dissemination and Regulation in Multi-Agent Simulations](https://aclanthology.org/2025.emnlp-main.325/) | Liu et al. | EMNLP 2025 | [MOSAIC](https://github.com/genglinliu/MOSAIC) | Models sharing and flagging on a social network to compare content moderation strategies in simulation. |
+| [Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations](https://aclanthology.org/2025.emnlp-main.1562/) | Wang et al. | EMNLP 2025 | [PersonaEvolve](https://github.com/HATS-ICT/PersonaEvolve) | Iteratively rewrites agent personas so that a crowd's collective behavior in an active shooter simulation matches expert expectations. |
 
 ### 2.5 Transportation and Energy Systems
 
